@@ -1,0 +1,27 @@
+.container {
+  position: fixed;
+  bottom: 0;
+  left: 20px;
+  height: 150px;
+}
+
+.step-logger {
+  display: flex;
+  gap: 5px;
+}
+
+.step-logger-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.step-logger-transition {
+  padding-inline: 5px;
+  background-color: #465657;
+  border-radius: 5px;
+}
+
+.step-logger-transition-marked {
+  background-color: #600867;
+}

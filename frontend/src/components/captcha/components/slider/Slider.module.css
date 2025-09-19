@@ -1,0 +1,10 @@
+.sliderBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 600px;
+}
+
+.sliderInput {
+  width: 400px;
+}

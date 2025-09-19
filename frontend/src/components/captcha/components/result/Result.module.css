@@ -1,0 +1,13 @@
+.result {
+  text-align: center;
+  font-size: larger;
+  font-weight: bolder;
+}
+
+.success {
+  color: lightseagreen;
+}
+
+.fail {
+  color: orangered;
+}
